@@ -1,8 +1,10 @@
+
+
 # ijkPlayer-so
 
 编译于 [ijkPlayer][1] ，支持更多格式
 
-当前版本暂未支持 https，编译过程中未 使用 ./init-android-openssl.sh
+当前版本暂未支持 https，编译过程中未使用 ./init-android-openssl.sh
 
 目前版本：k0.8.4
 
@@ -10,8 +12,6 @@
 
 1. ijkPlayer 的 README
 2. [IJKPlayer编译so支持HTTPS的踩坑历程][2]
-
-
 
 
 
